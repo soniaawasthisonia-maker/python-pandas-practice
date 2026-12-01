@@ -1,6 +1,6 @@
 # Pandas Notes: Day 1 to 4
 
-My own revision notes while learning Pandas. I wrote these in my own words so I can come back and revise quickly. The code is from my practice in Jupyter, using a small made-up employee table (`Name`, `Age`, `city`, `Salary`).
+My own revision notes while learning Pandas. The code is from my practice in Jupyter, using a small made-up employee table (`Name`, `Age`, `city`, `Salary`).
 
 | Day | What I covered |
 | --- | --- |
@@ -90,16 +90,6 @@ New column from a calculation:
 ```python
 table["Age_after_7_years"] = table["Age"] + 7
 ```
-
-**np.where()** works like an if-else for a whole column:
-
-```python
-import numpy as np
-
-table["Age_group"] = np.where(table["Age"] >= 31, "31 and Above", "below 31")
-```
-
-Format: `np.where(condition, value_if_true, value_if_false)`
 
 **lambda** is a tiny one-line function. `lambda x: x + 7` means "take x, add 7".
 
